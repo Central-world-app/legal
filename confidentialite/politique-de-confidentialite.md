@@ -1,6 +1,6 @@
 # Politique de confidentialité de Central
 
-_Version bêta 1.5 — dernière mise à jour : 27 novembre 2026_
+_Version bêta 1.5 — dernière mise à jour : 15 décembre 2026_
 
 Central est actuellement en **version bêta**. Cette politique décrit l'application telle qu'elle est distribuée aujourd'hui. Elle sera mise à jour à mesure que le service évolue, notamment à l'ouverture de nouvelles fonctions et lors de la création de la structure juridique qui exploitera Central.
 
